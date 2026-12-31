@@ -16,7 +16,6 @@ jobs:
       -
 
         name: Set up QEMU test
-
         uses: docker/setup-qemu-action@v3
 
       -
