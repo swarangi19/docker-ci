@@ -8,7 +8,8 @@ jobs:
 
   docker:
 
-    runs-on: ubuntu-latest
+    runs-on: 
+       labels: killer
 
     steps:
 
