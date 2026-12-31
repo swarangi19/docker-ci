@@ -8,8 +8,7 @@ jobs:
 
   docker:
 
-    runs-on: 
-       labels: killer
+    runs-on: self-hosted
 
     steps:
 
